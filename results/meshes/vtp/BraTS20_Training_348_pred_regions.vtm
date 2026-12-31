@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<VTKFile type="vtkMultiBlockDataSet" version="1.0" byte_order="LittleEndian" header_type="UInt32" compressor="vtkZLibDataCompressor">
+  <vtkMultiBlockDataSet>
+    <DataSet index="0" name="WT" file="BraTS20_Training_348_pred_regions/BraTS20_Training_348_pred_regions_0.vtp"/>
+    <DataSet index="1" name="TC" file="BraTS20_Training_348_pred_regions/BraTS20_Training_348_pred_regions_1.vtp"/>
+    <DataSet index="2" name="ET" file="BraTS20_Training_348_pred_regions/BraTS20_Training_348_pred_regions_2.vtp"/>
+    <DataSet index="3" name="ED" file="BraTS20_Training_348_pred_regions/BraTS20_Training_348_pred_regions_3.vtp"/>
+  </vtkMultiBlockDataSet>
+</VTKFile>

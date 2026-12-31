@@ -1,0 +1,5 @@
+region,FP_only,balanced,over,under
+ED,0,15,6,2
+ET,2,16,3,2
+TC,0,16,5,2
+WT,0,17,4,2

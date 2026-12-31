@@ -1,0 +1,9 @@
+region,small,mean,count
+ED,False,0.78,20
+ED,True,0.366,3
+ET,False,0.863,12
+ET,True,0.491,11
+TC,False,0.871,17
+TC,True,0.729,6
+WT,False,0.883,21
+WT,True,0.574,2
