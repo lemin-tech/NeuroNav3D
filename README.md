@@ -10,6 +10,10 @@ Segmentation automatique de tumeurs cérébrales (**BraTS 2020**) et reconstruct
 
 ---
 
+<img width="1202" height="397" alt="image" src="https://github.com/user-attachments/assets/a5b201b4-cf8a-4005-a9c8-50df60dfbca6" />
+
+
+
 ## Voir les résultats et la démonstration
 
 - **Résultats enregistrés** (sans exécution) : télécharger puis ouvrir `results/NeuroNav3D_resultats.html`. Métriques par patient : `results/*.csv`.
